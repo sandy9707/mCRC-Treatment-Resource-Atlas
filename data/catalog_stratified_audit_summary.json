@@ -1,0 +1,374 @@
+{
+  "audit_type": "Independent model-assisted blind stratified audit (native independent_readonly_llm_auditor, read-only, metadata-only; NOT blinded human dual-curator adjudication)",
+  "seed": 20261204,
+  "population_non_mirror": {
+    "Tier 1": 73,
+    "Tier 2": 262,
+    "Tier 3": 93
+  },
+  "sample_total": 90,
+  "per_stratum": {
+    "Tier 1": {
+      "agree": 23,
+      "n": 30,
+      "pct": 76.67,
+      "wilson_95ci": [
+        59.07,
+        88.21
+      ],
+      "pop_N": 73
+    },
+    "Tier 2": {
+      "agree": 20,
+      "n": 30,
+      "pct": 66.67,
+      "wilson_95ci": [
+        48.78,
+        80.77
+      ],
+      "pop_N": 262
+    },
+    "Tier 3": {
+      "agree": 27,
+      "n": 30,
+      "pct": 90.0,
+      "wilson_95ci": [
+        74.38,
+        96.54
+      ],
+      "pop_N": 93
+    }
+  },
+  "unweighted_overall": {
+    "agree": 70,
+    "n": 90,
+    "pct": 77.78,
+    "wilson_95ci": [
+      68.15,
+      85.13
+    ],
+    "cohens_kappa": 0.6667
+  },
+  "population_weighted": {
+    "pct": 73.44,
+    "ci95_fpc": [
+      63.17,
+      83.72
+    ],
+    "ci95_uncorr": [
+      62.36,
+      84.53
+    ],
+    "cohens_kappa": 0.5645
+  },
+  "confusion_matrix": {
+    "Tier 1 -> Tier 1": 23,
+    "Tier 1 -> Tier 2": 6,
+    "Tier 1 -> Tier 3": 1,
+    "Tier 2 -> Tier 1": 1,
+    "Tier 2 -> Tier 2": 20,
+    "Tier 2 -> Tier 3": 9,
+    "Tier 3 -> Tier 1": 1,
+    "Tier 3 -> Tier 2": 2,
+    "Tier 3 -> Tier 3": 27
+  },
+  "n_discordant": 20,
+  "discordant_entries": [
+    {
+      "audit_id": "A17",
+      "accession": "coadread_cass_2020",
+      "repository": "cBioPortal",
+      "n_samples": 146,
+      "pipeline_tier": "Tier 1",
+      "pipeline_raw": "tier_1_core_mCRC_systemic",
+      "blind_tier": "Tier 2",
+      "confidence": "high",
+      "note": "Clinical CRC genomics cohort. Stage and systemic treatment are unspecified.",
+      "has_summary": false,
+      "title": "Colorectal Cancer (CAS Shanghai, Cancer Cell 2020)"
+    },
+    {
+      "audit_id": "A20",
+      "accession": "E-MTAB-2479",
+      "repository": "ArrayExpress",
+      "n_samples": null,
+      "pipeline_tier": "Tier 1",
+      "pipeline_raw": "tier_1_core_mCRC_systemic",
+      "blind_tier": "Tier 2",
+      "confidence": "high",
+      "note": "Metastatic CRC patient tissues underwent miRNA profiling. Treatment is unspecified.",
+      "has_summary": false,
+      "title": "MicroRNA profiling of tumor and stromal tissue in metastatic colorectal paitents"
+    },
+    {
+      "audit_id": "A27",
+      "accession": "CMB-CRC",
+      "repository": "TCIA",
+      "n_samples": 62,
+      "pipeline_tier": "Tier 1",
+      "pipeline_raw": "tier_1_core_mCRC_systemic",
+      "blind_tier": "Tier 2",
+      "confidence": "high",
+      "note": "Longitudinal CRC imaging and biospecimen biobank. Systemic therapy is unspecified.",
+      "has_summary": false,
+      "title": "NCI Cancer Moonshot Biobank — Colorectal Cancer Longitudinal Imaging & Biospecimens"
+    },
+    {
+      "audit_id": "A38",
+      "accession": "Colorectal-Liver-Metastases",
+      "repository": "TCIA",
+      "n_samples": 197,
+      "pipeline_tier": "Tier 1",
+      "pipeline_raw": "tier_1_core_mCRC_systemic",
+      "blind_tier": "Tier 2",
+      "confidence": "high",
+      "note": "Preoperative CRLM imaging is explicit. Preoperative chemotherapy is undocumented.",
+      "has_summary": false,
+      "title": "Preoperative CT Imaging and Clinical Outcomes of Colorectal Liver Metastases (CRLM)"
+    },
+    {
+      "audit_id": "A58",
+      "accession": "GSE217414",
+      "repository": "GEO",
+      "n_samples": 4,
+      "pipeline_tier": "Tier 1",
+      "pipeline_raw": "tier_1_core_mCRC_systemic",
+      "blind_tier": "Tier 2",
+      "confidence": "high",
+      "note": "Four patients supplied CRC liver metastases for EGFR biology. Treatment unspecified.",
+      "has_summary": true,
+      "title": "Liver metastases originating from 4 colorectal cancer patients (CRC-LM)."
+    },
+    {
+      "audit_id": "A60",
+      "accession": "msk_chord_2024",
+      "repository": "cBioPortal",
+      "n_samples": 5584,
+      "pipeline_tier": "Tier 1",
+      "pipeline_raw": "tier_1_core_mCRC_systemic",
+      "blind_tier": "Tier 3",
+      "confidence": "low",
+      "note": "Ambiguous disease scope. Registry metadata identifies neither CRC cases nor therapy.",
+      "has_summary": false,
+      "title": "MSK-CHORD (MSK, Nature 2024)"
+    },
+    {
+      "audit_id": "A78",
+      "accession": "crc_nigerian_2020",
+      "repository": "cBioPortal",
+      "n_samples": 64,
+      "pipeline_tier": "Tier 1",
+      "pipeline_raw": "tier_1_core_mCRC_systemic",
+      "blind_tier": "Tier 2",
+      "confidence": "high",
+      "note": "Clinical genomics study compares mCRC populations without specifying systemic therapy.",
+      "has_summary": false,
+      "title": "Disparities in metastatic colorectal cancer between Africans and Americans (MSK, 2020)"
+    },
+    {
+      "audit_id": "A16",
+      "accession": "E-GEOD-18549",
+      "repository": "ArrayExpress",
+      "n_samples": null,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "medium",
+      "note": "Ambiguous primary sites. Advanced solid tumor study identifies no CRC cohort.",
+      "has_summary": false,
+      "title": "Expression Signatures Identify Origin of Primary and Therapeutic Strategies for Patients with Advanced Solid Tumors"
+    },
+    {
+      "audit_id": "A28",
+      "accession": "GSE231560",
+      "repository": "GEO",
+      "n_samples": 15,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "high",
+      "note": "The study concerns high-grade serous ovarian cancer.",
+      "has_summary": true,
+      "title": "Alternative splicing at a broad spectrum of target genes underlie epithelial to mesenchymal plasticity, metastatic dissemination, and resistance to chemotherapy in high-grade serous ovarian cancer."
+    },
+    {
+      "audit_id": "A34",
+      "accession": "GSE101607",
+      "repository": "GEO",
+      "n_samples": 60,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "medium",
+      "note": "Ambiguous primary site. Clinical bone metastases lack a documented colorectal origin.",
+      "has_summary": true,
+      "title": "Whole genome expression analysis of clinical bone metastasis samples"
+    },
+    {
+      "audit_id": "A61",
+      "accession": "GSE207194",
+      "repository": "GEO",
+      "n_samples": 61,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 1",
+      "confidence": "high",
+      "note": "CRC liver metastasis patients received chemotherapy and radical surgery.",
+      "has_summary": true,
+      "title": "CD8+ CD226high T cells in liver metastases dictate the prognosis of colorectal cancer patients treated with chemotherapy and radical surgery"
+    },
+    {
+      "audit_id": "A67",
+      "accession": "GSE311000",
+      "repository": "GEO",
+      "n_samples": 6,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "low",
+      "note": "Mechanistic bacterial exposure and neutrophil migration experiments. Specimen origin is ambiguous.",
+      "has_summary": true,
+      "title": "Intra-tumoral microbiota and host genotype cooperatively shape neutrophil antitumor activity in colorectal cancer"
+    },
+    {
+      "audit_id": "A73",
+      "accession": "GSE21228",
+      "repository": "GEO",
+      "n_samples": 118,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "high",
+      "note": "Histoculture assays measured drug response ex vivo in patient tissue.",
+      "has_summary": true,
+      "title": "Identification of SNP candidates associated with chemo-responsiveness in colorectal cancer patients"
+    },
+    {
+      "audit_id": "A74",
+      "accession": "E-GEOD-35144",
+      "repository": "ArrayExpress",
+      "n_samples": null,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "high",
+      "note": "Patient-derived CRC explants were evaluated as a preclinical mouse model.",
+      "has_summary": false,
+      "title": "Molecular Evaluation of Patient-Derived Colorectal Cancer Explants as a Pre-clinical Mouse Model of Colorectal Cancer"
+    },
+    {
+      "audit_id": "A75",
+      "accession": "GSE162104",
+      "repository": "GEO",
+      "n_samples": 60,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "high",
+      "note": "RNA sequencing profiled primary CRC cell lines.",
+      "has_summary": true,
+      "title": "RNAseq of primary colorectal cancer cell lines."
+    },
+    {
+      "audit_id": "A76",
+      "accession": "GSE319984",
+      "repository": "GEO",
+      "n_samples": 24,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "high",
+      "note": "Targeted RNA demethylation tests migration in CRC cells.",
+      "has_summary": true,
+      "title": "Targeted RNA N6-Methyladenosine Demethylation inhibits cell migration in colorectal cancer cells"
+    },
+    {
+      "audit_id": "A79",
+      "accession": "GSE122246",
+      "repository": "GEO",
+      "n_samples": 24,
+      "pipeline_tier": "Tier 2",
+      "pipeline_raw": "tier_2_clinical_CRC_context",
+      "blind_tier": "Tier 3",
+      "confidence": "medium",
+      "note": "Boundary case. Systemic therapy is explicitly adjuvant for stage III CRC.",
+      "has_summary": true,
+      "title": "RNA sequencing reveals PNN as a predictive biomarker of clinical outcome in stage III colorectal cancer patients treated with adjuvant chemotherapy"
+    },
+    {
+      "audit_id": "A33",
+      "accession": "GSE208713",
+      "repository": "GEO",
+      "n_samples": 568,
+      "pipeline_tier": "Tier 3",
+      "pipeline_raw": "tier_3_boundary_pdx_organoid_cell",
+      "blind_tier": "Tier 2",
+      "confidence": "medium",
+      "note": "Mixed human and xenograft CRC specimens include clinical tumors. Treatment unspecified.",
+      "has_summary": true,
+      "title": "Human derived and patient derived xenografts epigenome analysis of primary and metastasis colorectal cancer"
+    },
+    {
+      "audit_id": "A56",
+      "accession": "GSE308699",
+      "repository": "GEO",
+      "n_samples": 6,
+      "pipeline_tier": "Tier 3",
+      "pipeline_raw": "tier_3_boundary_pdx_organoid_cell",
+      "blind_tier": "Tier 1",
+      "confidence": "high",
+      "note": "Biopsies came from mCRC patients treated with KRASG12C and EGFR inhibitors.",
+      "has_summary": true,
+      "title": "YAP-driven stemness and TEAD-induced neuroendocrine cells drive resistance to KRASG12C therapies in metastatic colorectal cancer [Xenium Spatial Transcriptomics]"
+    },
+    {
+      "audit_id": "A64",
+      "accession": "GSE106923",
+      "repository": "GEO",
+      "n_samples": 20,
+      "pipeline_tier": "Tier 3",
+      "pipeline_raw": "tier_3_boundary_pdx_organoid_cell",
+      "blind_tier": "Tier 2",
+      "confidence": "low",
+      "note": "CRC liver metastasis SuperSeries. Specimen source is ambiguous and treatment unspecified.",
+      "has_summary": true,
+      "title": "Tissue-specific transcription reprogramming promotes liver metastasis of colorectal cancer"
+    }
+  ],
+  "publication_verified_blank_summary_reconciliation": {
+    "credited_tier1_blank_summary_accessions": [
+      "CMB-CRC",
+      "Colorectal-Liver-Metastases",
+      "coadread_cass_2020",
+      "crc_nigerian_2020",
+      "msk_chord_2024"
+    ],
+    "tier1_reconciled": {
+      "agree": 28,
+      "n": 30,
+      "pct": 93.33,
+      "wilson_95ci": [
+        78.68,
+        98.15
+      ]
+    },
+    "unweighted_reconciled": {
+      "agree": 75,
+      "n": 90,
+      "pct": 83.33,
+      "wilson_95ci": [
+        74.31,
+        89.63
+      ]
+    },
+    "population_weighted_reconciled": {
+      "pct": 76.29,
+      "ci95_fpc": [
+        66.14,
+        86.43
+      ]
+    },
+    "tier2_residual_preclinical_or_offtarget_in_sample": "9/30 (30.0%), plus 1/30 (3.3%) missed Tier-1 candidate (GSE207194)",
+    "honest_human_review_boundary": "Independent model-assisted blind stratified audit (independent_readonly_llm_auditor, read-only) on 90 non-mirror open entries; does NOT substitute for blinded dual-human curator adjudication."
+  }
+}

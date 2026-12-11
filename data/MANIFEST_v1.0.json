@@ -1,0 +1,102 @@
+{
+  "version": "v1.0",
+  "release_date": "2026-12-08",
+  "public_url": "https://mcrcdb.zhishanc204.eu.org/releases/v1.0/",
+  "code_license": "MIT",
+  "metadata_license": "CC-BY-4.0",
+  "random_seed": 20261204,
+  "files": {
+    "RELEASE_NOTES_v1.0.md": {
+      "bytes": 1090,
+      "sha256": "f8e99bb96a8a6cfc23ec41929d98c54899c757f12cd09e19bf2db63998a59094"
+    },
+    "all_cohorts.tsv": {
+      "bytes": 138210,
+      "sha256": "ef7ed5b92b95011ec87207c7924e7f818a6d612e1bd89dfb682b1fa8ec95cf59"
+    },
+    "audit_benchmark.json": {
+      "bytes": 48493,
+      "sha256": "98bd09e2cd29f5778e050125b826bf3744a949ee4b205ebeb5414f50285d0311"
+    },
+    "biomarker_data.json": {
+      "bytes": 1712802,
+      "sha256": "ae6f746b16c4aba27f849ade5a0cb0a4d591566869d93867a39028ff716232a4"
+    },
+    "controlled_registry.tsv": {
+      "bytes": 17054,
+      "sha256": "65ccfa958d188a1004116641d4e724b3a61181628735b3dcc4f6ab5056214935"
+    },
+    "data.json": {
+      "bytes": 11016409,
+      "sha256": "dbf2613f6ac4841913228a0168354d136a95c4167236d1316c637cb55b8eec23"
+    },
+    "deg/GSE104645_deg_roc.tsv": {
+      "bytes": 1591012,
+      "sha256": "8dbc7073dbf37b508020b03584983407a84ffb13d685c7d3e4f1618f29ca4f0a"
+    },
+    "deg/GSE19860_deg_roc.tsv": {
+      "bytes": 1759707,
+      "sha256": "aa255b38bd2b34947be5983270fcc9bb11895c2cf61d775a1260831e6b65be01"
+    },
+    "deg/GSE19862_deg_roc.tsv": {
+      "bytes": 1820452,
+      "sha256": "865b1e7e9ae664a0c08cabb141fdbc8414257857d0241c46791faa6372b89a78"
+    },
+    "deg/GSE28702_deg_roc.tsv": {
+      "bytes": 1812512,
+      "sha256": "dc5f36d295d1e150810707659ec3d089f8be991bc8c51ac6602fe403de6e87e5"
+    },
+    "deg/GSE62080_deg_roc.tsv": {
+      "bytes": 1766644,
+      "sha256": "7397e41d02dae573c80debd8395e74b2c496e3dae380fff403d7b0b6c31902e2"
+    },
+    "deg/GSE69657_deg_roc.tsv": {
+      "bytes": 1805731,
+      "sha256": "affef5a2160b010748aa7981cd2bf72062f17ad55e397e78ab2e48adf7b896ea"
+    },
+    "deg/GSE72968_deg_roc.tsv": {
+      "bytes": 1719428,
+      "sha256": "90944e3cd25e74c0e07ddcbefc846a56aa1c5ae81da80350fa448ffdbc7e09cd"
+    },
+    "deg/GSE72969_deg_roc.tsv": {
+      "bytes": 1724132,
+      "sha256": "cc1a9a5bd1daeeb768f57ec9f55c720062d72efa7f46082e37bcc4f26e44b886"
+    },
+    "geo_gsm_overlaps.tsv": {
+      "bytes": 1438,
+      "sha256": "0bd946aab40cc4933a34938c424f05eae35d9f0417bc414ed431e3a9f738fba6"
+    },
+    "geo_tier1_samples.tsv": {
+      "bytes": 1223336,
+      "sha256": "a057ead4c6e2e6993963f7032bb11c48ce52ede324e43a2466db07175cdc3253"
+    },
+    "msk_chord_crc_specimens.tsv": {
+      "bytes": 1301582,
+      "sha256": "b80941ea9c33ff5e408cec7d5eac38a7a6fe5638532857d0ba8b9c44b278eb02"
+    },
+    "msk_patient_overlaps.tsv": {
+      "bytes": 2228,
+      "sha256": "1f93e1fb89d759429dc31141320396cc7dc13f7fe371563c1e6e91ca85135d15"
+    },
+    "run_benchmarks_v1.0.py": {
+      "bytes": 46000,
+      "sha256": "c86d5e7cc62909acd4014a484b2734fc9426fb9d788aebd123f5914c53ff1b9e"
+    },
+    "tcia_crlm_patients.tsv": {
+      "bytes": 18733,
+      "sha256": "5ddc4f50073d37493d1b9135249bfa18e3d07d1778074a0f4808d2cee5a0880b"
+    },
+    "v04_external_samples.tsv": {
+      "bytes": 69541,
+      "sha256": "c7fcf76730bec6bfd2a37ff960c21bd7699f96aa5466a115a78794b62a69e6e3"
+    },
+    "v04_u3_fields.tsv": {
+      "bytes": 716601,
+      "sha256": "0627936dcfb1b3976bd5d2dad9bda18cb45b890511cc4bb4d34a1239af0d3c8f"
+    },
+    "v04_verified_baseline_biopsies.tsv": {
+      "bytes": 9038,
+      "sha256": "ab01b700865158167b88674faa16346f9f1b9fca21aa6c64ff97dba3d651caca"
+    }
+  }
+}

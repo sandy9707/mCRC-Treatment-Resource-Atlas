@@ -1,0 +1,10 @@
+Curated Metadata License — Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+All original curated metadata tables and harmonized summary annotations in `data/`
+are licensed under the Creative Commons Attribution 4.0 International License
+(https://creativecommons.org/licenses/by/4.0/).
+
+Original third-party records from NCBI GEO, ArrayExpress/BioStudies, cBioPortal,
+SRA/ENA, and TCIA remain governed by their respective repository terms and primary
+publication citations. Controlled-access resources listed in `controlled_registry.tsv`
+contain source-level provenance links only and do not redistribute restricted individual data.
