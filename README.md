@@ -66,6 +66,10 @@ python3 scripts/generate_figures.py --data-dir data --out-dir figures
 - **Source code (`scripts/`):** MIT License (see `LICENSE`).
 - **Curated metadata tables (`data/`):** Creative Commons Attribution 4.0 International (CC-BY-4.0; see `LICENSE-DATA`). Original underlying repository records remain subject to their respective host terms (GEO, ArrayExpress/BioStudies, cBioPortal, SRA/ENA, TCIA).
 
+## Acknowledgements
+
+This work was supported by the National Natural Science Foundation of China (Grant No. 72474125) and the Shanxi Key Laboratory Project (Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support; Grant No. 202504010931026). The funders had no role in study design, data collection, data analysis, data interpretation, or writing of the manuscript.
+
 ## Contact
 
 Peifeng He (Corresponding Author): `hepeifeng2006@126.com`  
