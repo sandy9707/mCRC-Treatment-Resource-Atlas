@@ -24,7 +24,7 @@ from scipy.stats import spearmanr
 import os
 ROOT = Path(os.environ.get("MCRC_ATLAS_DATA_ROOT", ".")).resolve()
 V07 = ROOT / "sections/21_2026-12-04_审计偏倚实证与v0.7升级/public-site-v0.7"
-MAT_DIR = ROOT / "sections/20_2026-12-02_顶刊对标与v0.6深度优化/omics_inputs/geo_matrices"
+MAT_DIR = Path(os.environ.get("MCRC_GEO_MAT_DIR", str(ROOT / "omics_inputs/geo_matrices")))
 OUT_JSON = ROOT / "data/expression_dedup_audit.json"
 
 GPL570 = ["GSE72968", "GSE72969", "GSE28702", "GSE19860", "GSE19862", "GSE62080", "GSE69657"]
